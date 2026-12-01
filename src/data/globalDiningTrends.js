@@ -14,7 +14,7 @@ export const GLOBAL_DINING_TRENDS = [
   },
   {
     "id": "6050",
-    "title": "[사설] 자영업의 새로운 생존 전략, 릴스(Reels)에 답이 있다",
+    "title": "[칼럼] 자영업의 새로운 생존 전략, 릴스(Reels)에 답이 있다",
     "summary": "대한민국 자영업 시장이 거대한 변화의 갈림길에 서 있다. 고물가와 인건비 상승, 임대료 부담, 소비 위축 등으로 소상공인...",
     "author": "글로벌 외식정보=신충섭 논설위원",
     "date": "2026.11.21",
@@ -189,5 +189,5 @@ export const TREND_CATEGORY_INFO = {
   subtitle: '외식업 경영 인사이트 & 푸드 트렌드 칼럼',
   sourceName: '글로벌외식정보',
   sourceUrl: 'https://www.hsgdn.co.kr/news/list.php?mcode=m247tk9&vg=photo',
-  lastUpdated: '2026.11.30'
+  lastUpdated: '2026.12.01'
 };
