@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6152",
+    "title": "[칼럼] 외식산업의 미래 경쟁력은 문화적 이해에서 결정된다",
+    "summary": "외식산업의 경쟁력은 더 이상 음식의 맛과 가격만으로 결정되지 않는다. 소비자의 문화적 배경과 가치관, 생활양식을 얼마...",
+    "author": "글로벌 외식정보=신충섭 논설위원",
+    "date": "2026.12.02",
+    "imageUrl": "/images/trends/trend_6152.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2611/thumb/350x270_100/06e4847f1be65478cd41579f0cc343006ec0f2f8.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6152&mcode=m247tk9"
+  },
+  {
     "id": "6074",
     "title": "불평하지 않는 손님이 더 무섭다… ‘침묵하는 고객’과 서비스 회복의 경제학",
     "summary": "저녁 영업을 마친 식당, 마감 정리를 하던 사장이 홀 직원에게 물었다. \"오늘 저녁 예약 손님들, 식사는 괜찮으셨대?&rdq...",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5593.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/a98c6430c9fca49b145bcf7f1739ad7bcb9fc9b1.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5593&mcode=m247tk9"
-  },
-  {
-    "id": "5585",
-    "title": "농산물 가격은 떨어지는데 농가는 울상… 식탁 물가는 왜 쉽게 내려가지 않을까",
-    "summary": "2026년 10월 19일 농림축산식품부가 발표한 자료에 따르면, 10월 상순 기준 파프리카와 샤인머스캣, 애호박 등의 도매가격은 평년보다 크게 낮아졌다. 농산물 작...",
-    "author": "글로벌외식정보",
-    "date": "2026.10.21",
-    "imageUrl": "/images/trends/trend_5585.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/b39781cdb6f04eff25eb6ba7cede1b0444d3ed1c.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5585&mcode=m247tk9"
   }
 ];
 
@@ -189,5 +189,5 @@ export const TREND_CATEGORY_INFO = {
   subtitle: '외식업 경영 인사이트 & 푸드 트렌드 칼럼',
   sourceName: '글로벌외식정보',
   sourceUrl: 'https://www.hsgdn.co.kr/news/list.php?mcode=m247tk9&vg=photo',
-  lastUpdated: '2026.12.01'
+  lastUpdated: '2026.12.02'
 };
