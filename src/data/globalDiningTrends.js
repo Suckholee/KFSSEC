@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6179",
+    "title": "[글로벌외식정보 특별기획] 와인에서 외식문화 산업까지… 새로운 전문직의 가능성을 열다 (www.kfssec.com)",
+    "summary": "사진:(주)라온오가닉 천월순명인(대표) 소믈리에파티컨설턴트자격증 (www.kfssec.com)외식산업이 빠르게 변화하고 있다. 과거에는 ...",
+    "author": "글로벌 외식정보=안형상 기자",
+    "date": "2026.12.03",
+    "imageUrl": "/images/trends/trend_6179.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2612/thumb/350x270_100/7012d9095fa603d4fe2ade2840285930b84c098a.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6179&mcode=m247tk9"
+  },
+  {
     "id": "6152",
     "title": "[칼럼] 외식산업의 미래 경쟁력은 문화적 이해에서 결정된다",
     "summary": "외식산업의 경쟁력은 더 이상 음식의 맛과 가격만으로 결정되지 않는다. 소비자의 문화적 배경과 가치관, 생활양식을 얼마...",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5611.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/7f5bfc96adcc8a6d02ad19239f2031a8afe6b507.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5611&mcode=m247tk9"
-  },
-  {
-    "id": "5593",
-    "title": "모든 것을 다 잘해야 하는 식당은 왜 위험할까",
-    "summary": "요즘 식당을 운영하는 사장님들의 하루를 들여다보면 숨이 턱 끝까지 찬다. 사람 구하기는 하늘의 별 따기이고, 인건비와 ...",
-    "author": "글로벌 외식정보=진익준 논설위원",
-    "date": "2026.10.21",
-    "imageUrl": "/images/trends/trend_5593.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/a98c6430c9fca49b145bcf7f1739ad7bcb9fc9b1.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5593&mcode=m247tk9"
   }
 ];
 
@@ -189,5 +189,5 @@ export const TREND_CATEGORY_INFO = {
   subtitle: '외식업 경영 인사이트 & 푸드 트렌드 칼럼',
   sourceName: '글로벌외식정보',
   sourceUrl: 'https://www.hsgdn.co.kr/news/list.php?mcode=m247tk9&vg=photo',
-  lastUpdated: '2026.12.02'
+  lastUpdated: '2026.12.03'
 };
