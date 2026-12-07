@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6227",
+    "title": "[인물 칼럼] 생명을 살리는 건강기능식품 철학에서 이웃을 품는 섬김까지, 라온오가닉 천월순 대표의 길",
+    "summary": "라온오가닉 천월순대표/ 경영학 박사/ 식이지도사/ 작가진정한 리더십과 삶의 품격은 화려한 단상 위의 구호가 아니라, 일...",
+    "author": "글로벌 외식정보=신충섭 논설위원",
+    "date": "2026.12.07",
+    "imageUrl": "/images/trends/trend_6227.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2612/thumb/350x270_100/6d7e0bed9ecab992e7084933d1f90a5c602ed650.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6227&mcode=m247tk9"
+  },
+  {
     "id": "6179",
     "title": "[글로벌외식정보 특별기획] 와인에서 외식문화 산업까지… 새로운 전문직의 가능성을 열다 (www.kfssec.com)",
     "summary": "사진:(주)라온오가닉 천월순명인(대표) 소믈리에파티컨설턴트자격증 (www.kfssec.com)외식산업이 빠르게 변화하고 있다. 과거에는 ...",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5646.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/779a934ba24112fda505309f7dde47cd044cdcde.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5646&mcode=m247tk9"
-  },
-  {
-    "id": "5611",
-    "title": "AP Hospitality Advisors Korea, 호텔 인터불고 대구 글로벌 호텔 브랜드 전환 프로젝트 주도적 지원…2027년 3월 말 개관 목표",
-    "summary": "사진: 호텔 인터불고 대구대구 호텔 관광산업에 새로운 도약의 가능성이 열리고 있다. AP Hospitality Advisors Korea가 호...",
-    "author": "글로벌 외식정보=발행인 안형상 대표기자",
-    "date": "2026.10.22",
-    "imageUrl": "/images/trends/trend_5611.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/7f5bfc96adcc8a6d02ad19239f2031a8afe6b507.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5611&mcode=m247tk9"
   }
 ];
 
