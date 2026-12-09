@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6240",
+    "title": "유명 맛집도 예외 없다…음식점 91곳 위생 위반 적발, 소비자 신뢰 흔들",
+    "summary": "식품의약품안전처는 지난 12월 8일 배달 음식점과 무인카페 등을 대상으로 실시한 집중 위생점검 결과, 식품위생법을 위반한 업소 91곳을 적발했다고 밝혔다....",
+    "author": "글로벌외식정보",
+    "date": "2026.12.09",
+    "imageUrl": "/images/trends/trend_6240.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2612/thumb/350x270_100/40fffae8777fd6ec4fe02612188edb2705e5e035.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6240&mcode=m247tk9"
+  },
+  {
     "id": "6227",
     "title": "[인물 칼럼] 생명을 살리는 건강기능식품 철학에서 이웃을 품는 섬김까지, 라온오가닉 천월순 대표의 길",
     "summary": "라온오가닉 천월순대표/ 경영학 박사/ 식이지도사/ 작가진정한 리더십과 삶의 품격은 화려한 단상 위의 구호가 아니라, 일...",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5647.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/36590028748b17b1d4b23e3c4c9878fdef859a8f.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5647&mcode=m247tk9"
-  },
-  {
-    "id": "5646",
-    "title": "사람을 지우기 전에, 사람의 일을 덜어내는 일에 대하여",
-    "summary": "식당이라는 장소가 궁지에 몰렸을 때, 사람들은 대개 가장 먼저 연필을 집어 든다. 그리고 낡은 출근부 위에서 누군가의 이...",
-    "author": "글로벌 외식정보=진익준 논설위원",
-    "date": "2026.10.24",
-    "imageUrl": "/images/trends/trend_5646.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/779a934ba24112fda505309f7dde47cd044cdcde.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5646&mcode=m247tk9"
   }
 ];
 
@@ -189,5 +189,5 @@ export const TREND_CATEGORY_INFO = {
   subtitle: '외식업 경영 인사이트 & 푸드 트렌드 칼럼',
   sourceName: '글로벌외식정보',
   sourceUrl: 'https://www.hsgdn.co.kr/news/list.php?mcode=m247tk9&vg=photo',
-  lastUpdated: '2026.12.08'
+  lastUpdated: '2026.12.09'
 };
