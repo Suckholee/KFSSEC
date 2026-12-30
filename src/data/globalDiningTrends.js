@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6492",
+    "title": "불황은 모든 음식점에 공평하게 찾아오는가?",
+    "summary": "경기가 나빠지면 음식점 사장들은 손님이 줄어든 이유를 경기침체에서 찾는다.물가가 오르고 생활비 부담이 커지면 사람들이 외식을 줄이는 것은 자연스러운...",
+    "author": "글로벌외식정보",
+    "date": "2026.12.30",
+    "imageUrl": "/images/trends/trend_6492.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2612/thumb/350x270_100/680370c3a43d494bfbe30c6a76e7a4a868348c34.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6492&mcode=m247tk9"
+  },
+  {
     "id": "6240",
     "title": "유명 맛집도 예외 없다…음식점 91곳 위생 위반 적발, 소비자 신뢰 흔들",
     "summary": "식품의약품안전처는 지난 12월 8일 배달 음식점과 무인카페 등을 대상으로 실시한 집중 위생점검 결과, 식품위생법을 위반한 업소 91곳을 적발했다고 밝혔다....",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5648.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/ff5b9bbffb306f7f3fb3ef216a6ce95d58e094b0.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5648&mcode=m247tk9"
-  },
-  {
-    "id": "5647",
-    "title": "불안을 파는 시장과 벼랑 끝의 사람들",
-    "summary": "점심 장사 준비로 분주한 오전 열한 시 무렵, 낡은 식당의 수화기 너머로 한 청년의 나긋나긋한 목소리가 흘러든다. \"대표...",
-    "author": "글로벌 외식정보=진익준 논설위원",
-    "date": "2026.10.24",
-    "imageUrl": "/images/trends/trend_5647.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/36590028748b17b1d4b23e3c4c9878fdef859a8f.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5647&mcode=m247tk9"
   }
 ];
 
