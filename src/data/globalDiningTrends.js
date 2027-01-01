@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6526",
+    "title": "[2027년 신년사] 외식산업의 새로운 도약, 변화의 시대를 넘어 희망의 미래로, 발행인 안형상",
+    "summary": "사진 안형상 글로벌외식정보지 발행인(안형상 박사, 한국외식창업교육원 이사장)존경하고 사랑하는 외식산업 관계자 여러...",
+    "author": "글로벌 외식정보=신충섭 논설위원",
+    "date": "2027.01.01",
+    "imageUrl": "/images/trends/trend_6526.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2701/thumb/350x270_100/2c113d4dba53da8f87adf5c21bcd03e2760aa7ef.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6526&mcode=m247tk9"
+  },
+  {
     "id": "6524",
     "title": "간판만 바꿨는데 손님이 사라졌다고?",
     "summary": "1. 4년 장사하고 독립했는데, 왜 손님이 안 올까?4년 동안 프랜차이즈 음식점을 하던 사장님이 있다고 해보자. 처음 가게를 열었을 때는 아는 게 하나도 없었다....",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5693.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/d6e6e25ca6ffc03334a6446a74cce6d7d00a8ecb.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5693&mcode=m247tk9"
-  },
-  {
-    "id": "5650",
-    "title": "매출은 1.7배 늘었는데, 왜 사장에게 남는 돈은 줄었을까",
-    "summary": "밤 열한 시가 조금 넘었다.마지막 손님이 돌아간 식당에는 몇 개의 불빛만 남아 있었다. 주방에서는 냉장고의 압축기가 낮은 소리로 돌아가고 있었다. 바닥에...",
-    "author": "글로벌외식정보",
-    "date": "2026.10.25",
-    "imageUrl": "/images/trends/trend_5650.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/5540b7a43727afc4768d20f63baaafbd085f93be.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5650&mcode=m247tk9"
   }
 ];
 
