@@ -3,6 +3,16 @@
 
 export const GLOBAL_DINING_TRENDS = [
   {
+    "id": "6524",
+    "title": "간판만 바꿨는데 손님이 사라졌다고?",
+    "summary": "1. 4년 장사하고 독립했는데, 왜 손님이 안 올까?4년 동안 프랜차이즈 음식점을 하던 사장님이 있다고 해보자. 처음 가게를 열었을 때는 아는 게 하나도 없었다....",
+    "author": "글로벌외식정보",
+    "date": "2027.01.01",
+    "imageUrl": "/images/trends/trend_6524.jpg",
+    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2701/thumb/350x270_100/38ac9bfeb994c6fdb1fdc3e92060180e95b8e71b.jpg",
+    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=6524&mcode=m247tk9"
+  },
+  {
     "id": "6492",
     "title": "불황은 모든 음식점에 공평하게 찾아오는가?",
     "summary": "경기가 나빠지면 음식점 사장들은 손님이 줄어든 이유를 경기침체에서 찾는다.물가가 오르고 생활비 부담이 커지면 사람들이 외식을 줄이는 것은 자연스러운...",
@@ -171,16 +181,6 @@ export const GLOBAL_DINING_TRENDS = [
     "imageUrl": "/images/trends/trend_5650.jpg",
     "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/5540b7a43727afc4768d20f63baaafbd085f93be.jpg",
     "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5650&mcode=m247tk9"
-  },
-  {
-    "id": "5648",
-    "title": "빈 상자의 비극과 별점의 몰락",
-    "summary": "공기를 배송받는 사람들택배 기사가 문앞에 묵직하게 내려놓고 가야 마땅할 대형 물걸레 청소기를 주문했는데, 정작 손에 쥐인 것은 손바닥만 한 골판지 상자...",
-    "author": "글로벌외식정보",
-    "date": "2026.10.25",
-    "imageUrl": "/images/trends/trend_5648.jpg",
-    "remoteImageUrl": "https://www.hsgdn.co.kr/data/cheditor4/2610/thumb/350x270_100/ff5b9bbffb306f7f3fb3ef216a6ce95d58e094b0.jpg",
-    "linkUrl": "https://www.hsgdn.co.kr/news/view.php?idx=5648&mcode=m247tk9"
   }
 ];
 
@@ -189,5 +189,5 @@ export const TREND_CATEGORY_INFO = {
   subtitle: '외식업 경영 인사이트 & 푸드 트렌드 칼럼',
   sourceName: '글로벌외식정보',
   sourceUrl: 'https://www.hsgdn.co.kr/news/list.php?mcode=m247tk9&vg=photo',
-  lastUpdated: '2026.12.31'
+  lastUpdated: '2027.01.01'
 };
